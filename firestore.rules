@@ -1,0 +1,409 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ------------------------------------------------------------------
+    // Global Primitives
+    // ------------------------------------------------------------------
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isAdmin() {
+      return isVerified() && (
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid)) ||
+        request.auth.token.email == 'baoguochen1982@gmail.com'
+      );
+    }
+
+    function isValidOptionalUrl(url) {
+      return url is string && url.size() <= 500 && (url == '' || url.matches('^https?://.+'));
+    }
+
+    function isValidArticleCategory(cat) {
+      return cat in ['Existential Risk', 'Misalignment', 'Social Impact', 'Autonomous Weapons', 'Governance'];
+    }
+
+    function isValidPostCategory(cat) {
+      return cat in ['Risk Analysis', 'Industry Watch', 'Philosophy & Ethics', 'Action & Advocacy', 'Reading Notes'];
+    }
+
+    // ------------------------------------------------------------------
+    // Entity Validation Blueprints (No existing()/diff() inside helpers)
+    // ------------------------------------------------------------------
+    function isValidUserPrivateProfile(data) {
+      return data.keys().hasAll(['uid', 'displayName', 'email', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'email', 'createdAt', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 60
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 200
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidBookmark(data) {
+      return data.keys().hasAll(['userId', 'articleId', 'title', 'category', 'sourceType', 'createdAt'])
+        && data.keys().hasOnly(['userId', 'articleId', 'title', 'category', 'sourceType', 'createdAt'])
+        && isValidId(data.userId)
+        && isValidId(data.articleId)
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 160
+        && isValidArticleCategory(data.category)
+        && data.sourceType in ['curated', 'community']
+        && data.createdAt is timestamp;
+    }
+
+    function isValidArticle(data) {
+      return data.keys().hasAll([
+          'title', 'summary', 'content', 'originalAuthor', 'sourceName', 'sourceUrl',
+          'category', 'authorId', 'authorName', 'status', 'endorsementCount', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'title', 'summary', 'content', 'originalAuthor', 'sourceName', 'sourceUrl',
+          'category', 'authorId', 'authorName', 'status', 'endorsementCount', 'createdAt', 'updatedAt'
+        ])
+        && data.title is string && data.title.size() >= 4 && data.title.size() <= 140
+        && data.summary is string && data.summary.size() >= 10 && data.summary.size() <= 400
+        && data.content is string && data.content.size() >= 20 && data.content.size() <= 16000
+        && data.originalAuthor is string && data.originalAuthor.size() >= 1 && data.originalAuthor.size() <= 80
+        && data.sourceName is string && data.sourceName.size() <= 80
+        && isValidOptionalUrl(data.sourceUrl)
+        && isValidArticleCategory(data.category)
+        && isValidId(data.authorId)
+        && data.authorName is string && data.authorName.size() >= 1 && data.authorName.size() <= 60
+        && data.status == 'published'
+        && data.endorsementCount is int && data.endorsementCount >= 0
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidReaction(data) {
+      return data.keys().hasAll(['userId', 'createdAt'])
+        && data.keys().hasOnly(['userId', 'createdAt'])
+        && isValidId(data.userId)
+        && data.createdAt is timestamp;
+    }
+
+    function isValidPost(data) {
+      return data.keys().hasAll([
+          'title', 'body', 'category', 'authorId', 'authorName',
+          'linkedArticleId', 'linkedArticleTitle', 'status',
+          'likeCount', 'commentCount', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'title', 'body', 'category', 'authorId', 'authorName',
+          'linkedArticleId', 'linkedArticleTitle', 'status',
+          'likeCount', 'commentCount', 'createdAt', 'updatedAt'
+        ])
+        && data.title is string && data.title.size() >= 4 && data.title.size() <= 140
+        && data.body is string && data.body.size() >= 10 && data.body.size() <= 8000
+        && isValidPostCategory(data.category)
+        && isValidId(data.authorId)
+        && data.authorName is string && data.authorName.size() >= 1 && data.authorName.size() <= 60
+        && data.linkedArticleId is string && data.linkedArticleId.size() <= 128
+        && data.linkedArticleTitle is string && data.linkedArticleTitle.size() <= 140
+        && data.status == 'published'
+        && data.likeCount is int && data.likeCount >= 0
+        && data.commentCount is int && data.commentCount >= 0
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidComment(data) {
+      return data.keys().hasAll(['postId', 'authorId', 'authorName', 'body', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['postId', 'authorId', 'authorName', 'body', 'createdAt', 'updatedAt'])
+        && isValidId(data.postId)
+        && isValidId(data.authorId)
+        && data.authorName is string && data.authorName.size() >= 1 && data.authorName.size() <= 60
+        && data.body is string && data.body.size() >= 2 && data.body.size() <= 3000
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // ------------------------------------------------------------------
+    // Admins (Read-only from client; managed via Console)
+    // ------------------------------------------------------------------
+    match /admins/{adminId} {
+      allow get: if isValidId(adminId) && isOwner(adminId);
+      allow list, create, update, delete: if false;
+    }
+
+    // ------------------------------------------------------------------
+    // Users: Strict PII Isolation
+    // ------------------------------------------------------------------
+    match /users/{userId}/private/{docId} {
+      allow get: if isValidId(userId) && isValidId(docId) && docId == 'profile' && (isOwner(userId) || isAdmin());
+      allow list: if false;
+
+      allow create: if isValidId(userId)
+        && docId == 'profile'
+        && isVerified()
+        && isOwner(userId)
+        && isValidUserPrivateProfile(incoming())
+        && incoming().uid == request.auth.uid
+        && incoming().email == request.auth.token.email
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isValidId(userId)
+        && docId == 'profile'
+        && isVerified()
+        && isOwner(userId)
+        && isValidUserPrivateProfile(incoming())
+        && incoming().uid == existing().uid
+        && incoming().email == existing().email
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'updatedAt']);
+
+      allow delete: if false;
+    }
+
+    match /users/{userId}/bookmarks/{bookmarkId} {
+      allow get: if isValidId(userId) && isValidId(bookmarkId) && isOwner(userId);
+      allow list: if isOwner(userId) && resource.data.userId == request.auth.uid;
+
+      allow create: if isValidId(userId)
+        && isValidId(bookmarkId)
+        && isVerified()
+        && isOwner(userId)
+        && isValidBookmark(incoming())
+        && incoming().userId == request.auth.uid
+        && incoming().articleId == bookmarkId
+        && incoming().createdAt == request.time;
+
+      allow update: if false;
+
+      allow delete: if isValidId(userId) && isValidId(bookmarkId) && isOwner(userId);
+    }
+
+    // ------------------------------------------------------------------
+    // Community-Submitted Articles
+    // ------------------------------------------------------------------
+    match /articles/{articleId} {
+      allow get: if isValidId(articleId) && existing().status == 'published';
+      allow list: if resource.data.status == 'published';
+
+      allow create: if isValidId(articleId)
+        && isVerified()
+        && isValidArticle(incoming())
+        && incoming().authorId == request.auth.uid
+        && incoming().endorsementCount == 0
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isValidId(articleId)
+        && isVerified()
+        && isValidArticle(incoming())
+        && incoming().authorId == existing().authorId
+        && incoming().createdAt == existing().createdAt
+        && incoming().status == existing().status
+        && incoming().updatedAt == request.time
+        && (
+          isAdmin()
+          || (
+            existing().authorId == request.auth.uid
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'title', 'summary', 'content', 'originalAuthor', 'sourceName', 'sourceUrl', 'category', 'updatedAt'
+            ])
+          )
+          || (
+            incoming().diff(existing()).affectedKeys().hasOnly(['endorsementCount', 'updatedAt'])
+            && (
+              (
+                incoming().endorsementCount == existing().endorsementCount + 1
+                && !exists(/databases/$(database)/documents/articles/$(articleId)/endorsements/$(request.auth.uid))
+                && existsAfter(/databases/$(database)/documents/articles/$(articleId)/endorsements/$(request.auth.uid))
+              )
+              || (
+                incoming().endorsementCount == existing().endorsementCount - 1
+                && exists(/databases/$(database)/documents/articles/$(articleId)/endorsements/$(request.auth.uid))
+                && !existsAfter(/databases/$(database)/documents/articles/$(articleId)/endorsements/$(request.auth.uid))
+              )
+            )
+          )
+        );
+
+      allow delete: if isValidId(articleId) && isVerified() && (existing().authorId == request.auth.uid || isAdmin());
+
+      match /endorsements/{userId} {
+        allow get: if isValidId(articleId) && isValidId(userId) && isOwner(userId);
+        allow list: if false;
+
+        allow create: if isValidId(articleId)
+          && isValidId(userId)
+          && isVerified()
+          && isOwner(userId)
+          && isValidReaction(incoming())
+          && incoming().userId == request.auth.uid
+          && incoming().createdAt == request.time
+          && exists(/databases/$(database)/documents/articles/$(articleId))
+          && getAfter(/databases/$(database)/documents/articles/$(articleId)).data.endorsementCount
+             == get(/databases/$(database)/documents/articles/$(articleId)).data.endorsementCount + 1;
+
+        allow update: if false;
+
+        allow delete: if isValidId(articleId)
+          && isValidId(userId)
+          && isVerified()
+          && isOwner(userId)
+          && exists(/databases/$(database)/documents/articles/$(articleId))
+          && getAfter(/databases/$(database)/documents/articles/$(articleId)).data.endorsementCount
+             == get(/databases/$(database)/documents/articles/$(articleId)).data.endorsementCount - 1;
+      }
+    }
+
+    // ------------------------------------------------------------------
+    // Community Posts, Likes & Comments
+    // ------------------------------------------------------------------
+    match /posts/{postId} {
+      allow get: if isValidId(postId) && existing().status == 'published';
+      allow list: if resource.data.status == 'published';
+
+      allow create: if isValidId(postId)
+        && isVerified()
+        && isValidPost(incoming())
+        && incoming().authorId == request.auth.uid
+        && incoming().likeCount == 0
+        && incoming().commentCount == 0
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isValidId(postId)
+        && isVerified()
+        && isValidPost(incoming())
+        && incoming().authorId == existing().authorId
+        && incoming().createdAt == existing().createdAt
+        && incoming().status == existing().status
+        && incoming().updatedAt == request.time
+        && (
+          isAdmin()
+          || (
+            existing().authorId == request.auth.uid
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'title', 'body', 'category', 'linkedArticleId', 'linkedArticleTitle', 'updatedAt'
+            ])
+          )
+          || (
+            incoming().diff(existing()).affectedKeys().hasOnly(['likeCount', 'updatedAt'])
+            && (
+              (
+                incoming().likeCount == existing().likeCount + 1
+                && !exists(/databases/$(database)/documents/posts/$(postId)/likes/$(request.auth.uid))
+                && existsAfter(/databases/$(database)/documents/posts/$(postId)/likes/$(request.auth.uid))
+              )
+              || (
+                incoming().likeCount == existing().likeCount - 1
+                && exists(/databases/$(database)/documents/posts/$(postId)/likes/$(request.auth.uid))
+                && !existsAfter(/databases/$(database)/documents/posts/$(postId)/likes/$(request.auth.uid))
+              )
+            )
+          )
+          || (
+            incoming().diff(existing()).affectedKeys().hasOnly(['commentCount', 'updatedAt'])
+            && (
+              incoming().commentCount == existing().commentCount + 1
+              || incoming().commentCount == existing().commentCount - 1
+            )
+          )
+        );
+
+      allow delete: if isValidId(postId) && isVerified() && (existing().authorId == request.auth.uid || isAdmin());
+
+      match /likes/{userId} {
+        allow get: if isValidId(postId) && isValidId(userId) && isOwner(userId);
+        allow list: if false;
+
+        allow create: if isValidId(postId)
+          && isValidId(userId)
+          && isVerified()
+          && isOwner(userId)
+          && isValidReaction(incoming())
+          && incoming().userId == request.auth.uid
+          && incoming().createdAt == request.time
+          && exists(/databases/$(database)/documents/posts/$(postId))
+          && getAfter(/databases/$(database)/documents/posts/$(postId)).data.likeCount
+             == get(/databases/$(database)/documents/posts/$(postId)).data.likeCount + 1;
+
+        allow update: if false;
+
+        allow delete: if isValidId(postId)
+          && isValidId(userId)
+          && isVerified()
+          && isOwner(userId)
+          && exists(/databases/$(database)/documents/posts/$(postId))
+          && getAfter(/databases/$(database)/documents/posts/$(postId)).data.likeCount
+             == get(/databases/$(database)/documents/posts/$(postId)).data.likeCount - 1;
+      }
+
+      match /comments/{commentId} {
+        allow get: if isValidId(postId)
+          && isValidId(commentId)
+          && get(/databases/$(database)/documents/posts/$(postId)).data.status == 'published';
+
+        allow list: if resource.data.postId == postId
+          && get(/databases/$(database)/documents/posts/$(postId)).data.status == 'published';
+
+        allow create: if isValidId(postId)
+          && isValidId(commentId)
+          && isVerified()
+          && isValidComment(incoming())
+          && incoming().postId == postId
+          && incoming().authorId == request.auth.uid
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && exists(/databases/$(database)/documents/posts/$(postId))
+          && get(/databases/$(database)/documents/posts/$(postId)).data.status == 'published'
+          && getAfter(/databases/$(database)/documents/posts/$(postId)).data.commentCount
+             == get(/databases/$(database)/documents/posts/$(postId)).data.commentCount + 1;
+
+        allow update: if isValidId(postId)
+          && isValidId(commentId)
+          && isVerified()
+          && isValidComment(incoming())
+          && incoming().postId == existing().postId
+          && incoming().authorId == existing().authorId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && (
+            isAdmin()
+            || (
+              existing().authorId == request.auth.uid
+              && incoming().diff(existing()).affectedKeys().hasOnly(['body', 'updatedAt'])
+            )
+          );
+
+        allow delete: if isValidId(postId)
+          && isValidId(commentId)
+          && isVerified()
+          && (existing().authorId == request.auth.uid || isAdmin())
+          && exists(/databases/$(database)/documents/posts/$(postId))
+          && getAfter(/databases/$(database)/documents/posts/$(postId)).data.commentCount
+             == get(/databases/$(database)/documents/posts/$(postId)).data.commentCount - 1;
+      }
+    }
+  }
+}

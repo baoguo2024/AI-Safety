@@ -1,0 +1,6 @@
+{
+  "name": "人类界线 — AI 风险档案与公共社区",
+  "description": "关注人工智能生存风险与社会冲击的独立文献档案与理性交流社区，收集深度警告文章、历史风险年表，并提供基于证据的人类公共讨论空间。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
