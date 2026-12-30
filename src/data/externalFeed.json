@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T09:52:03.914Z",
+  "lastUpdated": "2026-12-30T15:45:14.847Z",
   "sources": [
     "The Guardian — AI",
     "Future of Life Institute",
@@ -8,6 +8,105 @@
     "arXiv — Computers & Society"
   ],
   "items": [
+    {
+      "id": "feed-kmndv6",
+      "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in response to flagged change…",
+      "publishedAt": "2026-12-30T14:00:25.000Z"
+    },
+    {
+      "id": "feed-jqsevp",
+      "title": "Black Box: The Chatbots | Happy Accident | Episode 3",
+      "url": "https://www.theguardian.com/technology/video/2026/dec/30/black-box-the-chatbots-happy-accident-episode-3",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Why are AI chatbots pulling so many people down a rabbit hole? Our answer starts with the world’s first-ever chatbot, the strange effect it had on people and the ‘time bomb’ that exploded when ChatGPT was released four years ago. The result is a strange exp…",
+      "publishedAt": "2026-12-30T14:00:23.000Z"
+    },
+    {
+      "id": "feed-1qbc4zy",
+      "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job b…",
+      "publishedAt": "2026-12-30T12:00:20.000Z"
+    },
+    {
+      "id": "feed-fmw4a0",
+      "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but t…",
+      "publishedAt": "2026-12-30T11:46:55.000Z"
+    },
+    {
+      "id": "feed-1s6pt1a",
+      "title": "AI agents could be tasked with running disinformation drives, experts warn",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with runni…",
+      "publishedAt": "2026-12-30T08:00:16.000Z"
+    },
+    {
+      "id": "feed-11obkvq",
+      "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+      "url": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Experts have tracked accounts that channel millions of users towards rightwing narratives, helping shape the political tone of the nation AI agents could be tasked with running disinformation drives, experts warn At first glance, Yesterday UK looks like a m…",
+      "publishedAt": "2026-12-30T08:00:16.000Z"
+    },
+    {
+      "id": "feed-1ncujiw",
+      "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK economy in 2027 Recession alarm bells started to clang when…",
+      "publishedAt": "2026-12-30T08:00:15.000Z"
+    },
+    {
+      "id": "feed-rmisqf",
+      "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+      "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Larry Elliott: 2027 looks like a straight choice between boom and bust Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the…",
+      "publishedAt": "2026-12-30T06:00:13.000Z"
+    },
+    {
+      "id": "feed-1k8p10g",
+      "title": "Pathways to Harm from AI in Satellite Systems: An Interdisciplinary Analysis for AI Safety and Space Governance",
+      "url": "https://arxiv.org/abs/2612.45622",
+      "source": "arXiv — Computers & Society",
+      "category": "Governance",
+      "summary": "arXiv:2612.45622v1 Announce Type: new Abstract: Artificial intelligence is entering satellite systems, from ground operations to on-board processing and orbital data centres, yet AI safety research and space governance have developed largely apart. We prese…",
+      "publishedAt": "2026-12-30T05:00:00.000Z"
+    },
+    {
+      "id": "feed-1k8pug5",
+      "title": "Political Cycles in AI Safety Research",
+      "url": "https://arxiv.org/abs/2612.46833",
+      "source": "arXiv — Computers & Society",
+      "category": "Governance",
+      "summary": "arXiv:2612.46833v1 Announce Type: cross Abstract: Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety researc…",
+      "publishedAt": "2026-12-30T05:00:00.000Z"
+    },
+    {
+      "id": "feed-1k7bpnp",
+      "title": "A Description is Worth a Million Clicks",
+      "url": "https://arxiv.org/abs/2612.27582",
+      "source": "arXiv — Computers & Society",
+      "category": "Misalignment",
+      "summary": "arXiv:2612.27582v3 Announce Type: replace-cross Abstract: Representations of human preferences guide search, content feeds, advertising, and large language model (LLM) alignment. For decades, these representations have been learned from fixed-form signals (…",
+      "publishedAt": "2026-12-30T05:00:00.000Z"
+    },
     {
       "id": "feed-1rf2p6w",
       "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
@@ -268,33 +367,6 @@
       "category": "Misalignment",
       "summary": "1.1 Tl;dr Alignment is often conceptualized as AIs helping humans achieve their goals: AIs that increase people’s agency and empowerment; AIs that are helpful, corrigible, and/or obedient; AIs that avoid manipulating people. But that last one—manipulation—p…",
       "publishedAt": "2026-06-01T02:42:03.000Z"
-    },
-    {
-      "id": "feed-gziwwe",
-      "title": "Current AIs seem pretty misaligned to me",
-      "url": "https://www.alignmentforum.org/posts/WewsByywWNhX9rtwi/current-ais-seem-pretty-misaligned-to-me",
-      "source": "Alignment Forum (Curated)",
-      "category": "Misalignment",
-      "summary": "Many people—especially AI company employees [1] —believe current AI systems are well-aligned in the sense of genuinely trying to do what they're supposed to do (e.g., following their spec or constitution, obeying a reasonable interpretation of instructions)…",
-      "publishedAt": "2026-04-17T18:56:06.000Z"
-    },
-    {
-      "id": "feed-17w88cc",
-      "title": "Personality Self-Replicators",
-      "url": "https://www.alignmentforum.org/posts/fGpQ4cmWsXo2WWeyn/personality-self-replicators",
-      "source": "Alignment Forum (Curated)",
-      "category": "Misalignment",
-      "summary": "One-sentence summary I describe the risk of&nbsp; personality self-replicators , the threat of OpenClaw-like agents spreading in hard-to-control ways. &nbsp; Summary LLM agents like&nbsp; OpenClaw are defined by a small set of text files and are run by an o…",
-      "publishedAt": "2026-03-17T23:35:15.000Z"
-    },
-    {
-      "id": "feed-fbik1u",
-      "title": "models have some pretty funny attractor states",
-      "url": "https://www.alignmentforum.org/posts/mgjtEHeLgkhZZ3cEx/models-have-some-pretty-funny-attractor-states",
-      "source": "Alignment Forum (Curated)",
-      "category": "Misalignment",
-      "summary": "This work was conducted during the MATS 9.0 program under Neel Nanda and Senthooran Rajamanoharan. So what are attractor states? well.. B: PETAOMNI GOD-BIGBANGS HYPERBIGBANG—INFINITE-BIGBANG ULTRABIGBANG, GOD-BRO! Petaomni god-bigbangs qualia hyperbigbang-b…",
-      "publishedAt": "2026-03-04T04:39:17.000Z"
     }
   ]
 }
