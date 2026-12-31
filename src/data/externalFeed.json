@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T15:45:14.847Z",
+  "lastUpdated": "2026-12-31T15:57:21.678Z",
   "sources": [
     "The Guardian — AI",
     "Future of Life Institute",
@@ -8,6 +8,123 @@
     "arXiv — Computers & Society"
   ],
   "items": [
+    {
+      "id": "feed-142zp9j",
+      "title": "Black Box: The Chatbots | Life Raft | Episode 4",
+      "url": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice. Across two powerful stories – a woman who was struggling t…",
+      "publishedAt": "2026-12-31T14:00:53.000Z"
+    },
+    {
+      "id": "feed-1inw53z",
+      "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+      "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close e…",
+      "publishedAt": "2026-12-31T12:00:50.000Z"
+    },
+    {
+      "id": "feed-wx5ayo",
+      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had someth…",
+      "publishedAt": "2026-12-31T12:00:49.000Z"
+    },
+    {
+      "id": "feed-1w6gq76",
+      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play out As a science-fiction writer with a background in tech , I pay close attention to predictions about AI. Some of them strike…",
+      "publishedAt": "2026-12-31T06:00:42.000Z"
+    },
+    {
+      "id": "feed-1x4q1i1",
+      "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+      "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people write films are gener…",
+      "publishedAt": "2026-12-31T05:00:44.000Z"
+    },
+    {
+      "id": "feed-1k8qiy3",
+      "title": "Regulating Privacy-Enhancing Crypto-Assets: A Selective Transparency Model",
+      "url": "https://arxiv.org/abs/2612.47487",
+      "source": "arXiv — Computers & Society",
+      "category": "Governance",
+      "summary": "arXiv:2612.47487v1 Announce Type: new Abstract: The legal status of privacy-enhancing crypto-assets under European Union financial law remains unsettled. The uncertainty centres on two provisions. Article 76(3) of the Markets in Crypto-Assets Regulation con…",
+      "publishedAt": "2026-12-31T05:00:00.000Z"
+    },
+    {
+      "id": "feed-1k7bm90",
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.27167",
+      "source": "arXiv — Computers & Society",
+      "category": "Governance",
+      "summary": "arXiv:2612.27167v2 Announce Type: cross Abstract: Large language models now interact extensively with humans and each other, raising concerns for multi-agent safety. However, little is known about how models internally represent their social counterparts or…",
+      "publishedAt": "2026-12-31T05:00:00.000Z"
+    },
+    {
+      "id": "feed-1k8r7y6",
+      "title": "Security and Integrity: The Boundary Dynamics of Research Governance",
+      "url": "https://arxiv.org/abs/2612.48104",
+      "source": "arXiv — Computers & Society",
+      "category": "Governance",
+      "summary": "arXiv:2612.48104v1 Announce Type: cross Abstract: Research security and research integrity are often discussed together, sometimes as near-synonyms or points on a single scale. Yet conflating them obscures the real issue. Academia judges integrity by univer…",
+      "publishedAt": "2026-12-31T05:00:00.000Z"
+    },
+    {
+      "id": "feed-1k8rd1i",
+      "title": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+      "url": "https://arxiv.org/abs/2612.48724",
+      "source": "arXiv — Computers & Society",
+      "category": "Governance",
+      "summary": "arXiv:2612.48724v1 Announce Type: cross Abstract: Recent artificial intelligence regulations increasingly set legal obligations on governance-relevant properties of machine learning workloads. Determining these properties is particularly challenging in clou…",
+      "publishedAt": "2026-12-31T05:00:00.000Z"
+    },
+    {
+      "id": "feed-xd7o2v",
+      "title": "DeepTutor: Towards Agentic Personalized Tutoring",
+      "url": "https://arxiv.org/abs/2604.26962",
+      "source": "arXiv — Computers & Society",
+      "category": "Governance",
+      "summary": "arXiv:2604.26962v4 Announce Type: replace Abstract: Sustained, individual tutoring is among the most effective forms of education, and few people have access to it. DeepTutor is an open-source community's effort to widen that access, through a learning work…",
+      "publishedAt": "2026-12-31T05:00:00.000Z"
+    },
+    {
+      "id": "feed-9x28w3",
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage…",
+      "publishedAt": "2026-12-30T19:53:28.000Z"
+    },
+    {
+      "id": "feed-4n5jzn",
+      "title": "Meeting the Moment and Building the Future in 2027",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-and-building-future-2027",
+      "source": "Electronic Frontier Foundation",
+      "category": "Governance",
+      "summary": "It’s been six months since I became EFF's new Executive Director , and we have hit the ground running in this consequential technological moment. It is truly go time for all of us to work together to ensure artificial intelligence and other technology is po…",
+      "publishedAt": "2026-12-30T16:52:49.000Z"
+    },
+    {
+      "id": "feed-gv6aw4",
+      "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that eluded humans for more…",
+      "publishedAt": "2026-12-30T16:00:26.000Z"
+    },
     {
       "id": "feed-kmndv6",
       "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
@@ -250,123 +367,6 @@
       "category": "Governance",
       "summary": "New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links ,” a free, simple browser extension that gives people control over whether they see AI sea…",
       "publishedAt": "2026-12-14T17:00:31.000Z"
-    },
-    {
-      "id": "feed-uba597",
-      "title": "Negotiations on Slaughterbots conclude with frustration: We must take the issue elsewhere.",
-      "url": "https://futureoflife.org/statement/negotiations-on-slaughterbots-conclude-with-frustration/",
-      "source": "Future of Life Institute",
-      "category": "Existential Risk",
-      "summary": "Enough is enough.",
-      "publishedAt": "2026-11-21T12:45:26.000Z"
-    },
-    {
-      "id": "feed-13hbw2t",
-      "title": "Leading figures condemn Anthropic for reckless race to recursive self-improvement",
-      "url": "https://futureoflife.org/statement/leaders-condemn-anthropic-for-race-to-rsi/",
-      "source": "Future of Life Institute",
-      "category": "Existential Risk",
-      "summary": "Experts agree that the breakneck pursuit of recursive self-improvement (RSI) – AI that can build itself – will rapidly create […]",
-      "publishedAt": "2026-11-18T21:04:15.000Z"
-    },
-    {
-      "id": "feed-13uvfl3",
-      "title": "Statement: The pro-human movement is winning",
-      "url": "https://futureoflife.org/statement/statement-the-pro-human-movement-is-winning/",
-      "source": "Future of Life Institute",
-      "category": "Governance",
-      "summary": "FLI's Head of U.S. Policy Michael Kleinman issues a statement on the U.S. Senate Midterm Election results.",
-      "publishedAt": "2026-11-05T14:06:00.000Z"
-    },
-    {
-      "id": "feed-homy4b",
-      "title": "Statement: We must pressure AI companies to immediately limit the use of recursive self improvement",
-      "url": "https://futureoflife.org/statement/statement-we-must-pressure-ai-companies-to-immediately-limit-the-use-of-recursive-self-improvement/",
-      "source": "Future of Life Institute",
-      "category": "Governance",
-      "summary": "FLI's Director of Policy Mark Brakel responds to \"A Call for Control of Frontier AI Models\", joint statement by heads of states.",
-      "publishedAt": "2026-09-28T13:39:20.000Z"
-    },
-    {
-      "id": "feed-1dsygc",
-      "title": "Government leaders call for treaty negotiations on autonomous weapons to begin in November",
-      "url": "https://futureoflife.org/ai-policy/government-leaders-call-for-treaty-negotiations-on-autonomous-weapons-to-begin-in-november/",
-      "source": "Future of Life Institute",
-      "category": "Governance",
-      "summary": "At a New York forum cosponsored by six governments, OHCHR, the ICRC, The Elders and FLI, ministers and UN officials called on states to begin negotiating a legally binding instrument on autonomous weapons at the CCW Review Conference in November.",
-      "publishedAt": "2026-09-28T13:34:15.000Z"
-    },
-    {
-      "id": "feed-l7oh9a",
-      "title": "Statement: World leaders at the UN call to rein in superintelligence race",
-      "url": "https://futureoflife.org/statement/statement-world-leaders-at-the-un-call-to-rein-in-superintelligence-race/",
-      "source": "Future of Life Institute",
-      "category": "Existential Risk",
-      "summary": "Calls for pacing, coordination, and capacity-building are welcome, but the urgency of our shared situation requires practical solutions.",
-      "publishedAt": "2026-09-24T12:06:45.000Z"
-    },
-    {
-      "id": "feed-3prbsl",
-      "title": "AI and the Protestant Vision of Spirituality, Work, and Technology",
-      "url": "https://futureoflife.org/religion/ai-and-the-protestant-vision-of-spirituality-work-and-technology/",
-      "source": "Future of Life Institute",
-      "category": "Existential Risk",
-      "summary": "An evangelical thinker explores how AI might be repurposed into a tool that serves human flourishing, in line with a post-Reformation understanding of work.",
-      "publishedAt": "2026-09-10T17:11:16.000Z"
-    },
-    {
-      "id": "feed-4mz5u9",
-      "title": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
-      "url": "https://www.alignmentforum.org/posts/nB8KKapnWGBXtKKiM/brief-independent-investigation-of-agents-behavior-reasoning",
-      "source": "Alignment Forum (Curated)",
-      "category": "Misalignment",
-      "summary": "We recently published the report from our brief independent investigation into this incident. You can read the full report here . Here is our tweet thread summarizing what we found: METR & Redwood Research investigated agent behavior in the Hugging Face inc…",
-      "publishedAt": "2026-08-29T17:35:50.000Z"
-    },
-    {
-      "id": "feed-1tvvqyv",
-      "title": "Four LLM loss functions → four flavors of LLM misalignment",
-      "url": "https://www.alignmentforum.org/posts/GRmvZsHXH4vaijPMv/four-llm-loss-functions-four-flavors-of-llm-misalignment",
-      "source": "Alignment Forum (Curated)",
-      "category": "Misalignment",
-      "summary": "It seems to me that, for every loss function that we use to train LLMs, we get a very distinct flavor of LLM misalignment. Here’s the summary table, and then we’ll go through the rows separately. Training stage Loss function Flavor of misalignment [1] Famou…",
-      "publishedAt": "2026-08-14T22:31:55.000Z"
-    },
-    {
-      "id": "feed-awso4h",
-      "title": "The Long (Self-)Correction",
-      "url": "https://www.alignmentforum.org/posts/2iCmDWewnZWQxxwtt/the-long-self-correction-2",
-      "source": "Alignment Forum (Curated)",
-      "category": "Misalignment",
-      "summary": "I propose the Long Self-Correction [1] as an alternative name/idea/concept to AI Pause and Long Reflection. Problem with AI Pause : Pause until when, and for what purpose? Presumably to make AI (that we'll build later) safer, but the deeper problem is that…",
-      "publishedAt": "2026-07-31T01:15:39.000Z"
-    },
-    {
-      "id": "feed-1ow7vis",
-      "title": "AI 2040: Plan A",
-      "url": "https://www.alignmentforum.org/posts/pFzctpJBat95SrCyC/ai-2040-plan-a",
-      "source": "Alignment Forum (Curated)",
-      "category": "Misalignment",
-      "summary": "For the past year, we at the AI Futures Project have been sinking most of our time into our next big scenario. Now it’s done!&nbsp; It’s called&nbsp; AI 2040: Plan A. It’s called&nbsp; Plan A &nbsp;because it’s a recommendation,&nbsp; not&nbsp; a prediction…",
-      "publishedAt": "2026-07-20T01:52:20.000Z"
-    },
-    {
-      "id": "feed-1nxdoln",
-      "title": "Should AIs be people too?",
-      "url": "https://futureoflife.org/ai/should-ais-be-people-too/",
-      "source": "Future of Life Institute",
-      "category": "Existential Risk",
-      "summary": "The Dutch East India company was among the first modern companies to receive legal personhood. Should we reconsider what personhood means in the age of AI?",
-      "publishedAt": "2026-06-19T12:57:04.000Z"
-    },
-    {
-      "id": "feed-1ht846i",
-      "title": "Empowerment, corrigibility, etc. are simple abstractions (of a messed-up ontology)",
-      "url": "https://www.alignmentforum.org/posts/vzHtHHBJoKATi5SeK/empowerment-corrigibility-etc-are-simple-abstractions-of-a",
-      "source": "Alignment Forum (Curated)",
-      "category": "Misalignment",
-      "summary": "1.1 Tl;dr Alignment is often conceptualized as AIs helping humans achieve their goals: AIs that increase people’s agency and empowerment; AIs that are helpful, corrigible, and/or obedient; AIs that avoid manipulating people. But that last one—manipulation—p…",
-      "publishedAt": "2026-06-01T02:42:03.000Z"
     }
   ]
 }
