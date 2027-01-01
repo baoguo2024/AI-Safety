@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T15:57:21.678Z",
+  "lastUpdated": "2027-01-01T16:20:37.851Z",
   "sources": [
     "The Guardian — AI",
     "Future of Life Institute",
@@ -8,6 +8,114 @@
     "arXiv — Computers & Society"
   ],
   "items": [
+    {
+      "id": "feed-15y97mh",
+      "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
+      "url": "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Responding to an article on the use of AI to detect cardiovascular disease, Dr Michael Jackson applauds the technology but recommends a focus on disease prevention News that AI-driven analysis of CT scans in asymptomatic patients can detect evidence of&nbsp…",
+      "publishedAt": "2027-01-01T16:13:51.000Z"
+    },
+    {
+      "id": "feed-1m6jk7j",
+      "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding…",
+      "publishedAt": "2027-01-01T15:00:23.000Z"
+    },
+    {
+      "id": "feed-1t0g57m",
+      "title": "Inside the lobbying war over the US AI laws",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will hurt m…",
+      "publishedAt": "2027-01-01T15:00:22.000Z"
+    },
+    {
+      "id": "feed-4xte34",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "source": "The Guardian — AI",
+      "category": "Governance",
+      "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casu…",
+      "publishedAt": "2027-01-01T14:11:33.000Z"
+    },
+    {
+      "id": "feed-1ka3ixb",
+      "title": "Black Box: The Chatbots | The Line | Episode 5",
+      "url": "https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Continue readin…",
+      "publishedAt": "2027-01-01T14:00:22.000Z"
+    },
+    {
+      "id": "feed-o4nvq7",
+      "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly t…",
+      "publishedAt": "2027-01-01T12:00:19.000Z"
+    },
+    {
+      "id": "feed-kpe7mo",
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is p…",
+      "publishedAt": "2027-01-01T12:00:19.000Z"
+    },
+    {
+      "id": "feed-1py97wz",
+      "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a n…",
+      "publishedAt": "2027-01-01T06:00:11.000Z"
+    },
+    {
+      "id": "feed-1k8s28w",
+      "title": "Where Exactly Is the AI Text? A Fine-Grained Look at AI-Generated Text on the Web",
+      "url": "https://arxiv.org/abs/2612.49420",
+      "source": "arXiv — Computers & Society",
+      "category": "Governance",
+      "summary": "arXiv:2612.49420v1 Announce Type: new Abstract: Recent work has estimated that over a third of newly published pages on the open web contain AI-generated or AI-assisted text. These estimates, however, largely treat the web as a single population and lack th…",
+      "publishedAt": "2027-01-01T05:00:00.000Z"
+    },
+    {
+      "id": "feed-1k8s4qr",
+      "title": "Which Aspects of Public Responses to Generative AI Are Associated with National Cultural Dimensions? A 39-Country Comparison of YouTube Comments",
+      "url": "https://arxiv.org/abs/2612.49711",
+      "source": "arXiv — Computers & Society",
+      "category": "Governance",
+      "summary": "arXiv:2612.49711v1 Announce Type: new Abstract: How the public responds to generative AI (GAI) may shape its adoption and governance. Previous cross-national studies have linked attitudes and perceptions of AI to national cultural dimensions, but it remains…",
+      "publishedAt": "2027-01-01T05:00:00.000Z"
+    },
+    {
+      "id": "feed-1k8s3xk",
+      "title": "Praise Is More Obvious, Agreement Is More Harmful: Two Forms of AI Sycophancy Have Different Consequences",
+      "url": "https://arxiv.org/abs/2612.49626",
+      "source": "arXiv — Computers & Society",
+      "category": "Governance",
+      "summary": "arXiv:2612.49626v1 Announce Type: cross Abstract: There is growing concern that AI chatbots are sycophantic, or overly flattering and agreeable. Past work has found that sycophancy can entrench people's attitudes and reduce their willingness to repair inter…",
+      "publishedAt": "2027-01-01T05:00:00.000Z"
+    },
+    {
+      "id": "feed-1k9alhc",
+      "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+      "url": "https://arxiv.org/abs/2612.50644",
+      "source": "arXiv — Computers & Society",
+      "category": "Governance",
+      "summary": "arXiv:2612.50644v1 Announce Type: cross Abstract: As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models acro…",
+      "publishedAt": "2027-01-01T05:00:00.000Z"
+    },
     {
       "id": "feed-142zp9j",
       "title": "Black Box: The Chatbots | Life Raft | Episode 4",
@@ -259,114 +367,6 @@
       "category": "Social Impact",
       "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was…",
       "publishedAt": "2026-12-28T13:41:11.000Z"
-    },
-    {
-      "id": "feed-1j6q365",
-      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-      "source": "The Guardian — AI",
-      "category": "Governance",
-      "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also n…",
-      "publishedAt": "2026-12-28T00:39:46.000Z"
-    },
-    {
-      "id": "feed-1lt1ki4",
-      "title": "Britain’s safeguards against AI attacks are too weak | Letters",
-      "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
-      "source": "The Guardian — AI",
-      "category": "Social Impact",
-      "summary": "Patrick Cosgrove , Stuart Harrington and Raj Parkash respond to articles on the growing risks of AI and cyber-attacks Your report ( Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown, 18 December ) focuses on the AI lab…",
-      "publishedAt": "2026-12-27T16:03:10.000Z"
-    },
-    {
-      "id": "feed-1wnp0t0",
-      "title": "AI-generated words and images require human oversight | Letters",
-      "url": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
-      "source": "The Guardian — AI",
-      "category": "Governance",
-      "summary": "Don’t be fooled by posters that favour slick style over meaningful substance, warns Rebecca Rothwell Linguists and editors will recognise&nbsp;a parallel between AI-generated takeaway posters ( Signs of the times: how AI tools are taking takeaway posters in…",
-      "publishedAt": "2026-12-27T16:02:01.000Z"
-    },
-    {
-      "id": "feed-qn64n6",
-      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-      "source": "The Guardian — AI",
-      "category": "Social Impact",
-      "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people…",
-      "publishedAt": "2026-12-27T14:00:53.000Z"
-    },
-    {
-      "id": "feed-8gtson",
-      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
-      "source": "Electronic Frontier Foundation",
-      "category": "Social Impact",
-      "summary": "We live in a world where corporations and the government are constantly collecting information about us and developing new ways to extract even more of our data. In both the physical world and online, rapidly advancing digital technology has become the engi…",
-      "publishedAt": "2026-12-27T11:48:05.000Z"
-    },
-    {
-      "id": "feed-1dzb4oc",
-      "title": "The year the big tech backlash got real",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-      "source": "The Guardian — AI",
-      "category": "Social Impact",
-      "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in eve…",
-      "publishedAt": "2026-12-26T16:00:26.000Z"
-    },
-    {
-      "id": "feed-f6v696",
-      "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
-      "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
-      "source": "Electronic Frontier Foundation",
-      "category": "Governance",
-      "summary": "Do you ever feel like you're no longer in control of your search bar? These days, when you submit a web search using Google or Bing, you're first shown an AI summary, whether you want one or not. It would be great if these services included a setting to opt…",
-      "publishedAt": "2026-12-23T16:12:15.000Z"
-    },
-    {
-      "id": "feed-kfg4q3",
-      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
-      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
-      "source": "Electronic Frontier Foundation",
-      "category": "Governance",
-      "summary": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) , the invasive spying program that sweeps up the emails, texts, and other online communications of million…",
-      "publishedAt": "2026-12-22T21:32:12.000Z"
-    },
-    {
-      "id": "feed-cgkmip",
-      "title": "Victory! New York Governor Vetoes Threat to the Open Web",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "source": "Electronic Frontier Foundation",
-      "category": "Governance",
-      "summary": "New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy…",
-      "publishedAt": "2026-12-21T18:54:10.000Z"
-    },
-    {
-      "id": "feed-okuis9",
-      "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
-      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-      "source": "Electronic Frontier Foundation",
-      "category": "Governance",
-      "summary": "Google announced that as part of an FTC settlement , it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more control over the use of AI in schools. But…",
-      "publishedAt": "2026-12-17T21:52:28.000Z"
-    },
-    {
-      "id": "feed-rhwd6m",
-      "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
-      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
-      "source": "Electronic Frontier Foundation",
-      "category": "Governance",
-      "summary": "\"BECAUSE.\" That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches using the misspelling \"becasue.\" When a…",
-      "publishedAt": "2026-12-14T22:01:02.000Z"
-    },
-    {
-      "id": "feed-1ey44z",
-      "title": "EFF Launches Tool to Help People Take Control of AI",
-      "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
-      "source": "Electronic Frontier Foundation",
-      "category": "Governance",
-      "summary": "New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links ,” a free, simple browser extension that gives people control over whether they see AI sea…",
-      "publishedAt": "2026-12-14T17:00:31.000Z"
     }
   ]
 }
