@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T16:20:37.851Z",
+  "lastUpdated": "2027-01-02T15:02:53.361Z",
   "sources": [
     "The Guardian — AI",
     "Future of Life Institute",
@@ -8,6 +8,51 @@
     "arXiv — Computers & Society"
   ],
   "items": [
+    {
+      "id": "feed-g8753j",
+      "title": "Black Box: The Chatbots | What I Saw at the Double Six Ranch | Episode 6",
+      "url": "https://www.theguardian.com/technology/video/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-episode-6",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "From his remote property in rural Texas, the millionaire businessman Michael Samadi is plotting a new kind of civil rights movement – for the welfare and protection of AI systems. Guardian journalist Michael Safi spends an afternoon at the Double Six ranch,…",
+      "publishedAt": "2027-01-02T14:00:50.000Z"
+    },
+    {
+      "id": "feed-gttfct",
+      "title": "Meet Nova, the AI guard dog designed to keep vulnerable people safe",
+      "url": "https://www.theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Developers hope robot companion, which can help prevent falls, may eventually spot signs of sepsis and cognitive decline Nova is an adorable puppy – and like all good dogs, keeps guard for her owner. She is there to warn them if they are doing something dan…",
+      "publishedAt": "2027-01-02T13:00:50.000Z"
+    },
+    {
+      "id": "feed-1tbemtn",
+      "title": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
+      "url": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "Clothing that looks human-made and worn by an actual person will be increasingly desirable this year If your new year resolutions included ironing or finally taking that pile of washing to the dry cleaner, you may want to rethink them. For 2027, clothes tha…",
+      "publishedAt": "2027-01-02T13:00:49.000Z"
+    },
+    {
+      "id": "feed-1dv2lsm",
+      "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+      "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI The rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that…",
+      "publishedAt": "2027-01-02T06:00:43.000Z"
+    },
+    {
+      "id": "feed-10u5q4t",
+      "title": "The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here’s how | David Lammy",
+      "url": "https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary",
+      "source": "The Guardian — AI",
+      "category": "Social Impact",
+      "summary": "The PM must contend with wars, threats from AI and very unpredictable superpowers. As a former foreign secretary, this is my advice From the White House through the Foreign Office to the European Commission, there is an atmosphere of gloomy resignation as o…",
+      "publishedAt": "2027-01-02T05:00:39.000Z"
+    },
     {
       "id": "feed-15y97mh",
       "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
@@ -322,51 +367,6 @@
       "category": "Governance",
       "summary": "arXiv:2612.46833v1 Announce Type: cross Abstract: Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety researc…",
       "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "id": "feed-1k7bpnp",
-      "title": "A Description is Worth a Million Clicks",
-      "url": "https://arxiv.org/abs/2612.27582",
-      "source": "arXiv — Computers & Society",
-      "category": "Misalignment",
-      "summary": "arXiv:2612.27582v3 Announce Type: replace-cross Abstract: Representations of human preferences guide search, content feeds, advertising, and large language model (LLM) alignment. For decades, these representations have been learned from fixed-form signals (…",
-      "publishedAt": "2026-12-30T05:00:00.000Z"
-    },
-    {
-      "id": "feed-1rf2p6w",
-      "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
-      "source": "Electronic Frontier Foundation",
-      "category": "Governance",
-      "summary": "We’re at an inflection point for AI, and its future is still being decided. The real question isn’t whether AI is good or bad; it’s who gets to decide whether and how it shapes our lives, with what consequences. All of us, not just a handful of companies an…",
-      "publishedAt": "2026-12-28T17:31:10.000Z"
-    },
-    {
-      "id": "feed-utj6e",
-      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-      "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-      "source": "The Guardian — AI",
-      "category": "Social Impact",
-      "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to…",
-      "publishedAt": "2026-12-28T14:35:19.000Z"
-    },
-    {
-      "id": "feed-1jqviku",
-      "title": "Black Box: The Chatbots | Spirals | Episode 1",
-      "url": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
-      "source": "The Guardian — AI",
-      "category": "Social Impact",
-      "summary": "Across the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’, or is leading them to a higher spiritual realm. The Guardi…",
-      "publishedAt": "2026-12-28T14:00:23.000Z"
-    },
-    {
-      "id": "feed-56vpy6",
-      "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-      "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-      "source": "The Guardian — AI",
-      "category": "Social Impact",
-      "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was…",
-      "publishedAt": "2026-12-28T13:41:11.000Z"
     }
   ]
 }
